@@ -2,3 +2,10 @@
 __pycache__/
 *.pyc
 firmware/**/config_local.py
+
+# Local credentials and interpreter caches
+.env
+.env.*
+!.env.example
+**/__pycache__/
+*.py[cod]
